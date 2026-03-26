@@ -1,0 +1,2 @@
+Gene menor: NC_000913.3	RefSeq	CDS	190	255	.	+	0	ID=cds-NP_414542.1;Parent=gene-b0001;Dbxref=UniProtKB/Swiss-Prot:P0AD86,GenBank:NP_414542.1,ASAP:ABE-0000006,ECOCYC:EG11277,GeneID:944742;Name=NP_414542.1;gbkey=CDS;gene=thrL;locus_tag=b0001;product=thr operon leader peptide;protein_id=NP_414542.1;transl_table=11
+Gene mayor: NC_000913.3	RefSeq	gene	4640942	4641628	.	+	.	ID=gene-b4403;Dbxref=ASAP:ABE-0014442,ECOCYC:EG12309,GeneID:948924;Name=yjtD;gbkey=Gene;gene=yjtD;gene_biotype=protein_coding;gene_synonym=ECK4395,lasT;locus_tag=b4403

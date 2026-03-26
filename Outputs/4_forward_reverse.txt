@@ -1,0 +1,2 @@
+Strand Forward: 4738
+Strand Reverse: 4786

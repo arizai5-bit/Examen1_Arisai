@@ -1,0 +1,1 @@
+El string MR se encuentra: 1901 veces solo al inicio del renglón
